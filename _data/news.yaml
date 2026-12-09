@@ -1,5 +1,12 @@
 items:
   - date: "2026/12"
+    text: "Our new preprint introduces SpecDeck, an open-source framework that uses AI agents to analyse chemical measurements and link their findings to experimental evidence. We show that agents can determine molecular structures from NMR data and guide follow-up experiments."
+    links:
+      - label: "Preprint"
+        url: "https://arxiv.org/abs/2612.13505"
+    archived: n
+
+  - date: "2026/12"
     text: "In our new preprint, we find standard benchmarks for lipid nanoparticle discovery can overestimate how well machine learning models generalise to unseen chemistries, where they often struggle to beat simple baselines."
     links:
       - label: "Preprint"
