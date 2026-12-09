@@ -1,4 +1,14 @@
 papers:
+  - title: "Open-ended and auditable chemical discovery with AI agents"
+    authors: "Nicholas T. Runcie, Andrew S. Hackett, Jeremy Robertson, Angela J. Russell, Charlotte M. Deane, <b>Fergus Imrie</b>"
+    venue: "arXiv (preprint). 2026."
+    paper_pdf: "https://arxiv.org/abs/2612.13505"
+    bibtex: "/assets/bibtex/runcie2026specdeck.bib"
+    code: "https://github.com/oxpig/SpecDeck"
+    data: "https://doi.org/10.5281/zenodo.24841458"
+    selected: n
+    publication_type: preprint
+
   - title: "Chemical holdouts reveal limited generalization in AI-guided LNP discovery"
     authors: "Dimitar Georgiev, Lorenzo G. Stigliano, <b>Fergus Imrie</b>, Molly M. Stevens"
     venue: "bioRxiv (preprint). 2026."
