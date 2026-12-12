@@ -6,7 +6,7 @@ papers:
     bibtex: "/assets/bibtex/runcie2026specdeck.bib"
     code: "https://github.com/oxpig/SpecDeck"
     data: "https://doi.org/10.5281/zenodo.24841458"
-    selected: n
+    selected: y
     publication_type: preprint
 
   - title: "Chemical holdouts reveal limited generalization in AI-guided LNP discovery"
@@ -113,7 +113,7 @@ papers:
     paper_pdf: "https://ieeexplore.ieee.org/document/10842455"
     bibtex: "/assets/bibtex/imrie2025multimodal.bib"
     code: "https://github.com/vanderschaarlab/AutoPrognosis-Multimodal"
-    selected: y
+    selected: n
     publication_type: journal
 
   - title: "Machine Learning with Requirements: A Manifesto"
