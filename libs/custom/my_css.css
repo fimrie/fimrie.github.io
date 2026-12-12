@@ -125,10 +125,12 @@ ul.tab-nav li .active.button {
   font-size: 1.5rem;
   letter-spacing: .2rem;
   font-weight: 600; }
+/* Keep keyboard focus and section links below the sticky navigation. */
+html {
+  scroll-padding-top: 7.5rem; }
 .docs-section {
   border-top: 1px solid #eee;
   padding: 4rem 0;
-  scroll-margin-top: 7.5rem;
   margin-bottom: 0;}
 .footer {
   text-align: center;
@@ -266,9 +268,10 @@ ul.tab-nav li .active.button {
     justify-content: center;
     min-height: 44px;
     padding: 0 8px; }
+  html {
+    scroll-padding-top: 10rem; }
   .docs-section {
-    padding: 3.2rem 0;
-    scroll-margin-top: 10rem; }
+    padding: 3.2rem 0; }
   .paper .button {
     height: 44px;
     line-height: 42px; }
