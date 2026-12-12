@@ -34,7 +34,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby and install locked dependencies
-        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1
+        uses: ruby/setup-ruby@dded702b094698505298fa97dd589e6cd7f0db38 # v1
         with:
           bundler-cache: true
 
@@ -60,7 +60,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby and install locked dependencies
-        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1
+        uses: ruby/setup-ruby@dded702b094698505298fa97dd589e6cd7f0db38 # v1
         with:
           bundler-cache: true
 
@@ -79,7 +79,7 @@ jobs:
           persist-credentials: false
 
       - name: Reject newly introduced vulnerable dependencies
-        uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
 
   deploy:
     name: Deploy to GitHub Pages
