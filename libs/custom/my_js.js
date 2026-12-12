@@ -10,7 +10,10 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
 
+    var activeTab = tabs[0];
+
     function activateTab(tab) {
+      activeTab = tab;
       tabs.forEach(function (item, index) {
         var selected = item === tab;
         var panel = panels[index];
@@ -41,6 +44,16 @@ document.addEventListener('DOMContentLoaded', function () {
       tablist.closest('.docs-section').scrollIntoView({ block: 'start' });
     }
 
+    // Remember the active tab on section links so Back and Forward can restore it.
+    function sectionTab() {
+      var state = window.history.state || {};
+      var saved = tabs.find(function (tab) { return tab.id === state.publicationTab; });
+      if (saved) return saved;
+
+      window.history.replaceState(Object.assign({}, state, { publicationTab: activeTab.id }), '');
+      return activeTab;
+    }
+
     function restoreTab() {
       var tab = tabFromUrl();
       if (tab) {
@@ -48,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function () {
         // Keep the heading and category controls visible when following a link.
         scrollToPublications();
       } else {
-        activateTab(tabs[0]);
+        activateTab(sectionTab());
       }
     }
 
@@ -84,7 +97,17 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
 
-    activateTab(tabFromUrl() || tabs[0]);
+    // A tall panel can receive focus while its top outline is behind the menu.
+    panels.forEach(function (panel) {
+      panel.addEventListener('focus', function () {
+        if (panel.matches(':focus-visible') && panel.getBoundingClientRect().top <
+            parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)) {
+          scrollToPublications();
+        }
+      });
+    });
+
+    activateTab(tabFromUrl() || sectionTab());
     tablist.hidden = false;
     window.addEventListener('hashchange', restoreTab);
     if (tabFromUrl()) {
